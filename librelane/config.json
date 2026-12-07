@@ -1,0 +1,24 @@
+{
+  "DESIGN_NAME": "rv32i_soc",
+  "VERILOG_FILES": [
+    "dir::../rtl/core/rv32i_alu.v",
+    "dir::../rtl/core/regfile.v",
+    "dir::../rtl/core/imm_gen.v",
+    "dir::../rtl/core/control_unit.v",
+    "dir::../rtl/core/hazard_unit.v",
+    "dir::../rtl/core/lsu_align.v",
+    "dir::../rtl/core/rv32i_core.v",
+    "dir::../rtl/peripherals/gpio_mmio.v",
+    "dir::../rtl/peripherals/uart_tx.v",
+    "dir::../rtl/top/rv32i_soc.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20.0,
+  "PNR_SDC_FILE": "dir::../constraints/rv32i_soc.sdc",
+  "SIGNOFF_SDC_FILE": "dir::../constraints/rv32i_soc.sdc",
+  "FP_CORE_UTIL": 45,
+  "PL_TARGET_DENSITY_PCT": 55,
+  "SYNTH_STRATEGY": "AREA 0",
+  "RUN_KLAYOUT_XOR": false,
+  "RUN_KLAYOUT_DRC": false
+}

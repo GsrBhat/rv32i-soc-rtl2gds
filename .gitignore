@@ -1,0 +1,9 @@
+
+# Simulation & Waveform Artifacts
+sim_*
+*.vcd
+
+# LibreLane Run Outputs & Large Layout Binaries
+librelane/runs/
+*.gds
+*.gds.gz
